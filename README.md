@@ -1,4 +1,4 @@
-## Hi i am Kavitha R 👋
+## Hi, i am Kavitha R 👋
 
 <!--
 **KAVITHA-RANGASWAMY/KAVITHA-RANGASWAMY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
